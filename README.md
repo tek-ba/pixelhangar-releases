@@ -31,7 +31,7 @@ Sign in with Google on each device to keep your library, collections, wishlist a
 
 ## Support
 
-Found a problem or have an idea? Open an [issue](../../issues).
+Found a problem or have an idea? Open an [issue](../../issues). What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
