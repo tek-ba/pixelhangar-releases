@@ -1,5 +1,12 @@
 # Changes
 
+## 0.13.6
+
+- Pick your menu background: Aurora, Retro horizon or Hangar lights (Settings > Profile and appearance).
+- The search assistant understands a lot more: moods, sports, who you play with, decades, "retro", "haven't played in a while", "best rated", "anything" and more. It still suggests games when they don't have details like length or genre yet.
+- Wishlist covers load straight from the internet and aren't saved on your device.
+- **Windows:** cards and buttons react when the mouse moves over them.
+
 ## 0.13.5
 
 - Wishlist covers now come from the store the game is on (Steam, GOG, Google Play) instead of SteamGridDB.
