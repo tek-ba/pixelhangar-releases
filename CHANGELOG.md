@@ -1,5 +1,12 @@
 # Changes
 
+## 0.13.3
+
+- **Windows:** the full screen, music and quit buttons now sit on the Home screen, to the right of "More".
+- **Windows:** new button to mute the menu music. It takes effect right away.
+- **Windows:** the button hints match the app's theme and are easier to read.
+- **Windows:** the "Measure real play time" card no longer shows up. On Windows, time in emulators is counted on its own while the emulator runs.
+
 ## 0.13.2
 
 - **Windows:** leaving full screen works again (the setting, F11 and Alt+Enter).
