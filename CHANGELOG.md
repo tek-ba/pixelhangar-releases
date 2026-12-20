@@ -1,5 +1,12 @@
 # Changes
 
+## 0.13.2
+
+- **Windows:** leaving full screen works again (the setting, F11 and Alt+Enter).
+- **Windows:** full screen and quit buttons right under the logo in the side bar.
+- **Windows:** GOG sign-in opens in its own small window and closes by itself when you're done. No more copying the address.
+- The back arrow in Settings is easier to see in the dark theme, and the logo is easier to see in the light theme.
+
 ## 0.13.1
 
 - **Windows:** Steam games start straight in Steam, without opening the browser first.
