@@ -1,5 +1,13 @@
 # Changes
 
+## 0.13.7
+
+- **Windows:** mouse-over animations redone. Cards get a soft glow that follows their rounded shape, a highlight and a thin edge that follow the mouse, and covers tilt slightly toward it. The dark square behind buttons is gone.
+- **Windows:** "Installed" is now a switch next to the library title, and it stays the way you left it.
+- **Windows:** the Aurora background looks better on wide screens: soft clouds instead of flat stripes.
+- **Windows:** the background follows the mouse, with nearer layers moving more than distant ones. Works on all three backgrounds.
+- Retro horizon and Hangar lights now work in the light theme.
+
 ## 0.13.6
 
 - Pick your menu background: Aurora, Retro horizon or Hangar lights (Settings > Profile and appearance).
