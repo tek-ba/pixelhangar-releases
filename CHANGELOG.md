@@ -1,5 +1,11 @@
 # Changes
 
+## 0.13.4
+
+- GOG has its own icon.
+- **Windows:** importing the wishlist from Steam works without a Steam API key: PixelHangar finds the account you're signed in to in Steam. If Steam can't be read, or the wishlist is empty or private, PixelHangar now says so, even when GOG worked.
+- **Windows:** colors no longer look faded when HDR is on. PixelHangar fixes them by itself while HDR is on (Settings > Profile and appearance > Window).
+
 ## 0.13.3
 
 - **Windows:** the full screen, music and quit buttons now sit on the Home screen, to the right of "More".
