@@ -1,5 +1,12 @@
 # Changes
 
+## 0.13.5
+
+- Wishlist covers now come from the store the game is on (Steam, GOG, Google Play) instead of SteamGridDB.
+- **Windows:** new "Installed" filter in the library for Steam and GOG games.
+- **Windows:** the Steam Link button is gone from the library (it's only for phones and TVs).
+- **Windows:** typing in search no longer jumps to other screens.
+
 ## 0.13.4
 
 - GOG has its own icon.
